@@ -71,7 +71,7 @@ export const DevelopersFooter: React.FC<DevelopersFooterProps> = ({
 
           <li className="icon-content">
             <a
-              href="https://www.instagram.com/techspace_usict?fqnt=MWpnbmdjd25rcjRocA=="
+              href="https://www.instagram.com/techspace_usict"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
