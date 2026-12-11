@@ -3,6 +3,7 @@ import { Eye, EyeOff, Loader2, Moon, Sun } from "lucide-react";
 import { THEME_TOKENS } from "../theme/calendarTheme";
 import type { ThemeMode } from "../types/calendar";
 import { login, type AuthUser } from "../services/authService";
+import DevelopersFooter from "./DevelopersFooter";
 
 interface LoginPageProps {
   theme: ThemeMode;
@@ -37,32 +38,33 @@ export function LoginPage({ theme, onToggleTheme, onLogin }: LoginPageProps) {
 
   return (
     <div
-      className={`min-h-screen flex items-center justify-center px-4 py-10 ${
+      className={`min-h-screen flex flex-col ${
         theme === "dark" ? "ts-graphite-grid" : "ts-cream-grid"
       }`}
     >
-      <button
-        type="button"
-        onClick={onToggleTheme}
-        aria-label="Toggle theme"
-        className="absolute top-5 right-5 p-3 rounded-full border transition-colors"
-        style={{
-          color: palette.textPrimary,
-          background: palette.surfaceElevated,
-          borderColor: palette.border,
-        }}
-      >
-        {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
-      </button>
+      <div className="relative min-h-screen flex items-center justify-center px-4 py-10">
+        <button
+          type="button"
+          onClick={onToggleTheme}
+          aria-label="Toggle theme"
+          className="absolute top-5 right-5 p-3 rounded-full border transition-colors"
+          style={{
+            color: palette.textPrimary,
+            background: palette.surfaceElevated,
+            borderColor: palette.border,
+          }}
+        >
+          {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+        </button>
 
-      <div
-        className="w-full max-w-[410px] rounded-[22px] border p-7 sm:p-9"
-        style={{
-          background: palette.surfaceBackground,
-          borderColor: palette.border,
-          boxShadow: palette.cardShadow,
-        }}
-      >
+        <div
+          className="w-full max-w-[410px] rounded-[22px] border p-7 sm:p-9"
+          style={{
+            background: palette.surfaceBackground,
+            borderColor: palette.border,
+            boxShadow: palette.cardShadow,
+          }}
+        >
         <div className="mb-8 text-center">
           <h1
             className="text-3xl font-bold tracking-tight"
@@ -156,7 +158,10 @@ export function LoginPage({ theme, onToggleTheme, onLogin }: LoginPageProps) {
             {loading ? "Signing in..." : "Sign In"}
           </button>
         </form>
+        </div>
       </div>
+
+      <DevelopersFooter theme={theme} surface="canvas" />
     </div>
   );
 }
