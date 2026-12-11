@@ -1,0 +1,420 @@
+/* TechSpace Members Portal — Developers Footer */
+
+.ts-dev-footer {
+  position: relative;
+  margin: 40px -24px -24px;
+  padding: 80px 24px 56px;
+  border-radius: 0 0 19px 19px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  font-family: "DM Sans", "Plus Jakarta Sans", sans-serif;
+}
+
+/* Light theme: continues .ts-cream-grid and emerges smoothly from .um-page (#ffffff) */
+.ts-dev-footer--light {
+  background-color: #f6f2ec;
+  background-image:
+    linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      rgba(255, 255, 255, 0.72) 22%,
+      rgba(246, 242, 236, 0.12) 55%,
+      rgba(239, 233, 224, 0.45) 100%
+    ),
+    linear-gradient(to right, rgba(132, 168, 210, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(132, 168, 210, 0.16) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+  color: #292725;
+}
+
+/* Dark theme: continues .ts-graphite-grid and emerges smoothly from .um-page.dashboard-dark (#19191c) */
+.ts-dev-footer--dark {
+  border-radius: 0 0 17px 17px;
+  background-color: #101012;
+  background-image:
+    linear-gradient(
+      to bottom,
+      #19191c 0%,
+      rgba(25, 25, 28, 0.76) 24%,
+      rgba(16, 16, 18, 0.18) 58%,
+      rgba(12, 12, 14, 0.55) 100%
+    ),
+    linear-gradient(to right, rgba(41, 41, 45, 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(41, 41, 45, 0.5) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+  color: #ededf0;
+}
+
+/* Large decorative TECHSPACE watermark centered behind content */
+.ts-dev-footer__watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: clamp(3.5rem, 11vw, 11.5rem);
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+.ts-dev-footer--light .ts-dev-footer__watermark {
+  color: rgba(30, 27, 24, 0.042);
+}
+
+.ts-dev-footer--dark .ts-dev-footer__watermark {
+  color: rgba(242, 242, 243, 0.045);
+}
+
+/* Foreground content container */
+.ts-dev-footer__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 780px;
+}
+
+/* DEVELOPERS header with subtle side rules */
+.ts-dev-footer__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ts-dev-footer__line {
+  width: 56px;
+  height: 1px;
+}
+
+.ts-dev-footer--light .ts-dev-footer__line--left {
+  background: linear-gradient(90deg, transparent, rgba(140, 128, 116, 0.45));
+}
+
+.ts-dev-footer--light .ts-dev-footer__line--right {
+  background: linear-gradient(90deg, rgba(140, 128, 116, 0.45), transparent);
+}
+
+.ts-dev-footer--dark .ts-dev-footer__line--left {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16));
+}
+
+.ts-dev-footer--dark .ts-dev-footer__line--right {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.16), transparent);
+}
+
+.ts-dev-footer__title {
+  font-family: "Space Grotesk", "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #e64b4b;
+}
+
+/* Evenly distributed 5-column desktop grid, 2-3 columns on smaller screens */
+.ts-dev-footer__grid {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px 24px;
+  justify-items: center;
+  align-items: center;
+}
+
+.ts-dev-footer__name {
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-align: center;
+  line-height: 1.4;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 2px 4px;
+}
+
+.ts-dev-footer--light .ts-dev-footer__name {
+  color: #292725;
+}
+
+.ts-dev-footer--dark .ts-dev-footer__name {
+  color: #ededf0;
+}
+
+/* Scoped Uiverse-inspired Horizontal Social Icons with Animated Tooltips */
+.uiverse-social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 16px;
+}
+
+.uiverse-social-icons .icon-content {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.uiverse-social-icons .icon-content .tooltip {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  opacity: 0;
+  visibility: hidden;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.35);
+  transition: opacity 300ms ease, top 300ms ease;
+  z-index: 30;
+}
+
+.uiverse-social-icons .icon-content:hover .tooltip,
+.uiverse-social-icons .icon-content:focus-within .tooltip {
+  opacity: 1;
+  visibility: visible;
+  top: -44px;
+}
+
+.uiverse-social-icons .icon-content a {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition:
+    color 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.ts-dev-footer--light .uiverse-social-icons .icon-content a {
+  color: #585049;
+  background-color: #fdfbf8;
+  border: 1px solid #e7e0d7;
+}
+
+.ts-dev-footer--dark .uiverse-social-icons .icon-content a {
+  color: #b8b8c0;
+  background-color: #222226;
+  border: 1px solid #34343a;
+}
+
+.uiverse-social-icons .icon-content a:hover,
+.uiverse-social-icons .icon-content a:focus-visible {
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+}
+
+.ts-dev-footer--dark .uiverse-social-icons .icon-content a:hover,
+.ts-dev-footer--dark .uiverse-social-icons .icon-content a:focus-visible {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(255, 255, 255, 0.16);
+}
+
+.uiverse-social-icons .icon-content a svg {
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  display: block;
+  transition: color 300ms ease;
+}
+
+.uiverse-social-icons .icon-content a .filled {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: 50%;
+  background-color: #000;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 450ms ease-in-out;
+  will-change: transform;
+}
+
+.uiverse-social-icons .icon-content a:hover .filled,
+.uiverse-social-icons .icon-content a:focus-visible .filled {
+  transform: scaleY(1);
+}
+
+/* LinkedIn */
+.uiverse-social-icons a[data-social="linkedin"] .filled,
+.uiverse-social-icons a[data-social="linkedin"] ~ .tooltip {
+  background-color: #0274b3;
+}
+
+/* Instagram */
+.uiverse-social-icons a[data-social="instagram"] .filled,
+.uiverse-social-icons a[data-social="instagram"] ~ .tooltip {
+  background: linear-gradient(
+    45deg,
+    #405de6,
+    #5b51db,
+    #b33ab4,
+    #c135b4,
+    #e1306c,
+    #fd1f1f
+  );
+}
+
+/* Responsive grid & edge bleed matching .um-page breakpoints */
+@media (max-width: 820px) {
+  .ts-dev-footer__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px 18px;
+  }
+}
+
+@media (max-width: 760px) {
+  .um-page > .ts-dev-footer--panel {
+    margin: 32px -14px -24px;
+    padding: 64px 16px 44px;
+  }
+}
+
+/* Dashboard panel bleed matching dashboard-responsive.css breakpoints */
+.dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+  margin: 36px calc(clamp(14px, 2vw, 24px) * -1) calc(clamp(14px, 2vh, 24px) * -1);
+}
+
+@media (min-width: 1600px) {
+  .dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+    margin: 40px -28px -28px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1600px) {
+  .dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+    margin: 36px -20px -20px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+    margin: 32px -16px -18px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+    margin: 32px -14px -16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard-page:not(.um-page) > .ts-dev-footer--panel {
+    margin: 28px -12px -16px;
+    padding: 64px 16px 44px;
+    border-radius: 0 0 13px 13px;
+  }
+}
+
+/* Embedded surface (e.g. inside All Meets scroll region) */
+.ts-dev-footer--embedded {
+  margin: 32px 0 0;
+  padding: 64px 20px 44px;
+  border-radius: 0;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Canvas surface (e.g. Calendar & Login pages sitting directly on .ts-cream-grid / .ts-graphite-grid) */
+.ts-dev-footer--canvas {
+  margin: 24px 0 0;
+  padding: 68px 24px 52px;
+  border-radius: 0;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.ts-dev-footer--canvas.ts-dev-footer--light {
+  background-color: transparent;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(246, 242, 236, 0) 0%,
+    rgba(239, 233, 224, 0.55) 100%
+  );
+  background-size: 100% 100%;
+}
+
+.ts-dev-footer--canvas.ts-dev-footer--dark {
+  background-color: transparent;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(16, 16, 18, 0) 0%,
+    rgba(10, 10, 12, 0.62) 100%
+  );
+  background-size: 100% 100%;
+}
+
+@media (max-width: 520px) {
+  .ts-dev-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+  }
+
+  .ts-dev-footer__name {
+    font-size: 13px;
+  }
+
+  .ts-dev-footer__line {
+    width: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uiverse-social-icons .icon-content .tooltip {
+    top: -44px;
+    transition: opacity 150ms ease, visibility 150ms ease;
+  }
+
+  .uiverse-social-icons .icon-content a,
+  .uiverse-social-icons .icon-content a svg {
+    transition-duration: 150ms;
+  }
+
+  .uiverse-social-icons .icon-content a .filled {
+    transform: scaleY(1);
+    opacity: 0;
+    transition: opacity 150ms ease;
+  }
+
+  .uiverse-social-icons .icon-content a:hover .filled,
+  .uiverse-social-icons .icon-content a:focus-visible .filled {
+    opacity: 1;
+  }
+}

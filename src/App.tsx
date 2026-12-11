@@ -92,6 +92,7 @@ import {
   matchesMeetingCategoryFilter,
 } from "./utils/meetingFilters";
 import UserManagement from "./pages/UserManagement";
+import DevelopersFooter from "./components/DevelopersFooter";
 
 function BackgroundDecor({ theme }: { theme: ThemeMode }) {
   const isDark = theme === "dark";
@@ -1286,7 +1287,8 @@ export function App() {
           />
 
           {activeNav === "calendar" ? (
-            <div className="ts-calendar-grid flex-1 min-w-0 min-h-0 overflow-hidden">
+            <div className="flex-1 min-w-0 min-h-0 overflow-y-auto ts-scroll ts-page-scroll">
+            <div className="ts-calendar-grid h-full flex-1 min-w-0 min-h-0 overflow-hidden">
               {/* Desktop Fluid Left Panel: Mini-Calendar + Club Filters */}
               <div className="hidden lg:block lg:mr-2.5 xl:mr-3.5 lg:h-full lg:overflow-hidden">
                 <LeftPanel
@@ -1604,6 +1606,8 @@ export function App() {
 
               {/* Conditional Right Meetings Panel */}
               {renderConditionalMeetingsPanel()}
+            </div>
+            <DevelopersFooter theme={theme} surface="canvas" />
             </div>
           ) : activeNav === "meets" ? (
             <AllMeetsView

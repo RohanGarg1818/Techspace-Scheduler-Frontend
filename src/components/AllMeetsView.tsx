@@ -51,6 +51,7 @@ import {
   canManageMom,
   canPermanentlyDeleteMeeting,
 } from '../utils/permissions';
+import DevelopersFooter from './DevelopersFooter';
 
 export type AllMeetsTab = 'past' | 'today' | 'upcoming';
 
@@ -848,7 +849,8 @@ export const AllMeetsView: React.FC<AllMeetsViewProps> = ({
         </div>
 
         {/* Meeting Cards List (Same card design as Calendar section; inactive until clicked) */}
-        <div className="flex-1 min-h-0 overflow-y-auto ts-scroll pr-0.5">
+        <div className="flex-1 min-h-0 overflow-y-auto ts-scroll pr-0.5 flex flex-col">
+          <div className="flex-1">
           {displayedMeets.length === 0 ? (
             <div
               className="rounded-[15px] border p-6 text-center mt-2"
@@ -967,6 +969,8 @@ export const AllMeetsView: React.FC<AllMeetsViewProps> = ({
               })}
             </div>
           )}
+          </div>
+          <DevelopersFooter theme={theme} surface="embedded" />
         </div>
       </main>
 

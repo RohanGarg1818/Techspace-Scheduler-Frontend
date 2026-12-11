@@ -22,6 +22,7 @@ import {
   addOrUpdateTeamMember,
   removeTeamMember,
 } from "../services/teamService";
+import DevelopersFooter from "../components/DevelopersFooter";
 
 const ROLE_OPTIONS = [
   { value: "faculty", label: "Faculty" },
@@ -722,6 +723,8 @@ export default function UserManagement({ theme = "light" }) {
             </div>
           </div>
         )}
+
+        <DevelopersFooter theme={theme} />
       </div>
     );
   }
@@ -943,6 +946,8 @@ export default function UserManagement({ theme = "light" }) {
         isFaculty={isFaculty}
         onRefresh={loadData}
       />
+
+      <DevelopersFooter theme={theme} />
 
       {showModal && (
         <div

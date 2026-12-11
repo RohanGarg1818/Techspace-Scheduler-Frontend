@@ -13,6 +13,7 @@ import {
 import "../dashboard.css";
 import "../dashboard-responsive.css";
 import { fetchTeams } from "../services/teamService";
+import DevelopersFooter from "../components/DevelopersFooter";
 
 const isPastMeeting = (meeting) =>
   meeting.date && meeting.date < new Date().toISOString().slice(0, 10);
@@ -741,6 +742,7 @@ export default function Dashboard({
           </div>
         </section>
       </main>
+      <DevelopersFooter theme={theme} />
     </div>
   );
 }
